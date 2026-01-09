@@ -1,7 +1,7 @@
 import { useGames } from "@/hooks/use-games";
 import { GameCard } from "@/components/GameCard";
 import { Button } from "@/components/ui/button";
-import { ChevronRight, Zap } from "lucide-react";
+import { ChevronRight, Zap, Flame } from "lucide-react";
 import { Link } from "wouter";
 
 export default function Home() {
