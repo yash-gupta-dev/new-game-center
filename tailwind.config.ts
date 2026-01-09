@@ -83,6 +83,8 @@ export default {
         },
       },
       fontFamily: {
+        display: ["'Orbitron'", "sans-serif"],
+        body: ["'Rajdhani'", "sans-serif"],
         sans: ["var(--font-sans)"],
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
